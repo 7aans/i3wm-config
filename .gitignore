@@ -1,0 +1,31 @@
+# Personal/system files
+*.log
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Editor / OS files
+.vscode/
+.DS_Store
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+*~
+
+# Personal screenshots
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Local test files
+test-*
